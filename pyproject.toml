@@ -1,0 +1,27 @@
+[project]
+name = "frame-art"
+version = "0.1.0"
+description = "Custom 4K Museum Parchment Art Mode Mod, ACR Privacy Shield, and Live Acoustic Multi-Zone Sonos Cinema RSI App for Samsung The Frame TV"
+authors = [
+    { name = "linden doss", email = "linden@dossmd.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp>=3.14.5",
+    "dnslib>=0.9.26",
+    "httpx>=0.29.0",
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+    "samsungframetv[async]>=4.4.0",
+    "scipy>=1.18.1",
+    "soco>=0.33.4",
+    "sounddevice>=0.5.6",
+    "websockets>=17.4",
+]
+
+[project.scripts]
+frame-art = "frame_art.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"

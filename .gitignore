@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & OS files
+.venv/
+.DS_Store
+
+# Large rendered 4K JPEGs and raw museum scan caches (reproducible from data/master_catalog.json)
+gallery/
+
+# Local private state, TV pairing tokens, TLS private keys, logs, and audio recordings
+data/certs/
+data/tv_token.txt
+data/config.json
+data/art_state.json
+data/autotune_history.json
+data/dns_shield_log.json
+data/greatroom_calibration.json
+data/greatroom_spatial_map.json
+data/live_movie_analysis.json
+data/live_movie_sample.wav
+data/sonos_toggle_state.json
+data/movie_clips/
+data/*.log
